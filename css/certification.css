@@ -1,0 +1,234 @@
+/* Certification Page Styles */
+.cert-progress {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 30px;
+}
+
+.progress-step {
+    text-align: center;
+    flex: 1;
+    position: relative;
+}
+
+.progress-step span {
+    display: inline-flex;
+    width: 30px;
+    height: 30px;
+    background-color: #e0e0e0;
+    border-radius: 50%;
+    align-items: center;
+    justify-content: center;
+    color: #7f8c8d;
+    font-weight: bold;
+}
+
+.progress-step p {
+    margin-top: 5px;
+    font-size: 0.8rem;
+    color: #7f8c8d;
+}
+
+.progress-step.active span {
+    background-color: #27ae60;
+    color: white;
+}
+
+.progress-step.active p {
+    color: #27ae60;
+    font-weight: 500;
+}
+
+.progress-step:not(:last-child)::after {
+    content: '';
+    position: absolute;
+    top: 15px;
+    left: 50%;
+    right: -50%;
+    height: 2px;
+    background-color: #e0e0e0;
+    z-index: -1;
+}
+
+.certification-form {
+    background-color: white;
+    border-radius: 10px;
+    padding: 30px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+}
+
+.form-step {
+    display: none;
+}
+
+.form-step.active {
+    display: block;
+}
+
+.map-container {
+    height: 200px;
+    background-color: #f5f7fa;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 20px;
+    position: relative;
+    overflow: hidden;
+}
+
+.btn-map {
+    background-color: #27ae60;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.document-requirements {
+    margin-bottom: 30px;
+}
+
+.document-requirements .requirement {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.document-requirements i {
+    color: #27ae60;
+    margin-right: 10px;
+}
+
+.upload-box {
+    border: 2px dashed #e0e0e0;
+    border-radius: 8px;
+    padding: 30px;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.3s;
+    margin-bottom: 15px;
+}
+
+.upload-box:hover {
+    border-color: #27ae60;
+    background-color: rgba(39, 174, 96, 0.05);
+}
+
+.upload-box i {
+    font-size: 2rem;
+    color: #7f8c8d;
+    margin-bottom: 10px;
+}
+
+.upload-preview {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.upload-preview img {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.payment-summary {
+    background-color: #f8f9fa;
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 30px;
+}
+
+.payment-summary .summary-item {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+    padding-bottom: 10px;
+    border-bottom: 1px dashed #e0e0e0;
+}
+
+.payment-summary .total {
+    font-weight: bold;
+    font-size: 1.1rem;
+    border-bottom: none;
+    margin-top: 15px;
+}
+
+.method-options {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.method-option input {
+    display: none;
+}
+
+.method-option label {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.method-option input:checked + label {
+    border-color: #27ae60;
+    background-color: rgba(39, 174, 96, 0.05);
+}
+
+.method-option i {
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+    color: #27ae60;
+}
+
+.method-option img {
+    height: 30px;
+    margin-bottom: 10px;
+}
+
+.terms-agreement {
+    margin: 30px 0;
+    display: flex;
+    align-items: center;
+}
+
+.terms-agreement input {
+    margin-right: 10px;
+}
+
+.payment-loader {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.payment-loader i {
+    font-size: 3rem;
+    color: #27ae60;
+    margin-bottom: 20px;
+}
+
+/* Responsive Styles */
+@media (max-width: 768px) {
+    .cert-progress {
+        flex-wrap: wrap;
+    }
+    
+    .progress-step {
+        flex: 0 0 33.33%;
+        margin-bottom: 15px;
+    }
+    
+    .method-options {
+        grid-template-columns: 1fr;
+    }
+}
